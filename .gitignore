@@ -2,3 +2,6 @@ build/
 managed_components/
 sdkconfig
 sdkconfig.old
+desktop/sim
+desktop/test_sim
+desktop/test_sim.dSYM
